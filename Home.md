@@ -1,0 +1,1 @@
+Welcome to the escritura_libre wiki!
